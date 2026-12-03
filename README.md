@@ -1,5 +1,5 @@
 # Numpy-Array-Analyzer
-Add Python program for input number statistics
+Python program for input number statistics
 
 ## Lab 4 – FPL19: NumPy Array Analyzer
 # Sample Input/Output 1
